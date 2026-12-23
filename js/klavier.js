@@ -1,6 +1,6 @@
 // Klavier: spielt Notenlisten mit mehreren Stimmen. Reines JS ohne Web Audio, laeuft auch in Node.
 // Stueck: { bpm (Viertel), takt (Sechzehntel pro Takt), auftakt, rit, stimmen: [{ noten, vol, pedal }] }
-// Noten:  "E5" = Sechzehntel, "A4/4" = Viertel, "C4+E4/8" = Akkord, "-/2" = Pause, "|" = Taktstrich
+// Noten:  "E5" = Sechzehntel, "A4/4" = Viertel, "C4+E4/8" = Akkord, "-/2" = Pause, "A4/t" = Sechzehnteltriole (2/3), "|" = Taktstrich
 // pedal:  Toene klingen bis zum naechsten Vielfachen dieser Sechzehntel-Zahl weiter (Haltepedal)
 // rit:    die letzten n Sechzehntel werden allmaehlich langsamer
 const STUFEN = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
@@ -20,9 +20,9 @@ export function lies(text, takt, auftakt = 0) {
       if ((pos - auftakt) % takt) throw new Error(`Takt ${nr} hat die falsche Laenge (Position ${pos})`);
       continue;
     }
-    const [n, l] = tok.split('/'), len = l ? +l : 1;
+    const [n, l] = tok.split('/'), len = l === 't' ? 2 / 3 : l ? +l : 1;
     if (n !== '-') for (const x of n.split('+')) noten.push({ pos, len, midi: midi(x) });
-    pos += len;
+    pos = Math.round((pos + len) * 6) / 6; // Triolen ohne Rundungsfehler
   }
   return { noten, ende: pos };
 }

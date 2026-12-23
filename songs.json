@@ -423,7 +423,7 @@
     },
     {
       "id": "fuer-elise",
-      "titel": "Für Elise (Hauptthema)",
+      "titel": "Für Elise",
       "kuenstler": "Ludwig van Beethoven",
       "genre": "Klassik",
       "emoji": "🌹",
@@ -435,16 +435,29 @@
         "bpm": 68,
         "takt": 6,
         "auftakt": 2,
-        "rit": 10,
+        "rit": 12,
         "stimmen": [
           {
             "vol": 0.85,
-            "noten": "E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/2 - B4 C5 D5 | E5/3 G4 F5 E5 | D5/3 F4 E5 D5 | C5/3 E4 D5 C5 | B4/2 - E4 E5 - | - E5 E6 -/2 D#5 | E5 -/2 D#5 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/2 - B4 C5 D5 | E5/3 G4 F5 E5 | D5/3 F4 E5 D5 | C5/3 E4 D5 C5 | B4/2 - E4 E5 - | - E5 E6 -/2 D#5 | E5 -/2 D#5 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/6"
+            "noten": "E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/2 - B4 C5 D5 | E5/3 G4 F5 E5 | D5/3 F4 E5 D5 | C5/3 E4 D5 C5 | B4/2 - E4 E5 - | - E5 E6 -/2 D#5 | E5 -/2 D#5 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/2 - B4 C5 D5 | E5/3 G4 F5 E5 | D5/3 F4 E5 D5 | C5/3 E4 D5 C5 | B4/2 - E4 E5 - | - E5 E6 -/2 D#5 | E5 -/2 D#5 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/2 - E4+C5 F4+C5 E4+G4+C5 | C5/4 F5/1.5 E5/.5 | E5/2 D5/2 Bb5/1.5 A5/.5 | A5 G5 F5 E5 D5 C5 | Bb4/2 A4/2 A4/.5 G4/.5 A4/.5 Bb4/.5 | C5/4 D5 D#5 | E5/3 E5 F5 A4 | C5/4 D5/1.5 B4/.5 | C5/.5 G5/.5 G4/.5 G5/.5 A4/.5 G5/.5 B4/.5 G5/.5 C5/.5 G5/.5 D5/.5 G5/.5 | E5/.5 G5/.5 C6/.5 B5/.5 A5/.5 G5/.5 F5/.5 E5/.5 D5/.5 G5/.5 F5/.5 D5/.5 | C5/.5 G5/.5 G4/.5 G5/.5 A4/.5 G5/.5 B4/.5 G5/.5 C5/.5 G5/.5 D5/.5 G5/.5 | E5/.5 G5/.5 C6/.5 B5/.5 A5/.5 G5/.5 F5/.5 E5/.5 D5/.5 G5/.5 F5/.5 D5/.5 | E5/.5 F5/.5 E5/.5 D#5/.5 E5/.5 B4/.5 E5/.5 D#5/.5 E5/.5 B4/.5 E5/.5 D#5/.5 | E5/3 B4 E5 D#5 | E5/3 B4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/2 - B4 C5 D5 | E5/3 G4 F5 E5 | D5/3 F4 E5 D5 | C5/3 E4 D5 C5 | B4/2 - E4 E5 - | - E5 E6 -/2 D#5 | E5 -/2 D#5 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | -/108 | -/18 | Bb6/t A6/t G#6/t G6/t F#6/t F6/t E6/t D#6/t D6/t | C#6/t C6/t B5/t Bb5/t A5/t G#5/t G5/t F#5/t F5/t | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/2 - B4 C5 D5 | E5/3 G4 F5 E5 | D5/3 F4 E5 D5 | C5/3 E4 D5 C5 | B4/2 - E4 E5 - | - E5 E6 -/2 D#5 | E5 -/2 D#5 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 G#4 B4 | C5/2 - E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4/2 - C4 E4 A4 | B4/2 - E4 C5 B4 | A4/6"
           },
           {
             "vol": 0.55,
             "pedal": 6,
-            "noten": "-/2 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | C3 G3 C4 -/3 | G2 G3 B3 -/3 | A2 E3 A3 -/3 | E2 E3 -/3 E4 | E5 -/2 D#5 E5 - | - D#5 E5 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | C3 G3 C4 -/3 | G2 G3 B3 -/3 | A2 E3 A3 -/3 | E2 E3 -/3 E4 | E5 -/2 D#5 E5 - | - D#5 E5 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3"
+            "noten": "-/2 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | C3 G3 C4 -/3 | G2 G3 B3 -/3 | A2 E3 A3 -/3 | E2 E3 -/3 E4 | E5 -/2 D#5 E5 - | - D#5 E5 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | C3 G3 C4 -/3 | G2 G3 B3 -/3 | A2 E3 A3 -/3 | E2 E3 -/3 E4 | E5 -/2 D#5 E5 - | - D#5 E5 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | -/90 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | C3 G3 C4 -/3 | G2 G3 B3 -/3 | A2 E3 A3 -/3 | E2 E3 -/3 E4 | E5 -/2 D#5 E5 - | - D#5 E5 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | -/138 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | C3 G3 C4 -/3 | G2 G3 B3 -/3 | A2 E3 A3 -/3 | E2 E3 -/3 E4 | E5 -/2 D#5 E5 - | - D#5 E5 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3 | -/6 | A2 E3 A3 -/3 | E2 E3 G#3 -/3 | A2 E3 A3 -/3"
+          },
+          {
+            "vol": 0.5,
+            "noten": "-/2 | -/258 | A2 E3 A3 Bb3+C4 A3+C4 G3+Bb3+C4 | F3 A3 C4 A3 C4 A3 | F3 Bb3 D4 Bb3 D4 Bb3 | F3 E4 F3+G3+Bb3 E4 F3+G3+Bb3 E4 | F3 A3 C4 A3 C4 A3 | F3 A3 C4 A3 C4 A3 | E3 A3 C4 A3 D3+D4 F3 | G3 E4 G3 E4 G3 F4 | C4+E4/2 - F4+G4 E4+G4 D4+F4+G4 | C4+E4+G4/2 F3+A3/2 G3+B3/2 | C4/2 - F4+G4 E4+G4 D4+F4+G4 | C4+E4+G4/2 F3+A3/2 G3+B3/2 | G#3+B3/2 -/4 | -/6 | -/6 | -/126 | A2 A2 A2 A2 A2 A2 | A2 A2 A2 A2 A2 A2 | A2 A2 A2 A2 A2 A2 | A2 A2 A2 A2 A2 A2 | A2 A2 A2 A2 A2 A2 | D2+A2 D2+A2 D2+A2 D2+A2 D2+A2 D2+A2 | D#2+A2 D#2+A2 D#2+A2 D#2+A2 D#2+A2 D#2+A2 | E2+A2 E2+A2 E2+A2 E2+A2 E2+G#2 E2+G#2 | A2 A2 A2 A2 A2 A2 | A2 A2 A2 A2 A2 A2 | A2 A2 A2 A2 A2 A2 | A2 A2 A2 A2 A2 A2 | A2 A2 A2 A2 A2 A2 | Bb2 Bb2 Bb2 Bb2 Bb2 Bb2 | Bb2 Bb2 Bb2 Bb2 Bb2 Bb2 | B2 B2 B2 B2 B2 B2 | C3/4 -/2 | E3+G#3/2 -/4 | A2/2 -/2 A3+C4+E4/2 | A3+C4+E4/2 -/2 A3+C4+E4/2 | A3+C4+E4/2 -/2 A3+C4+E4/2 | A3+C4+E4/2 -/4 | -/6 |"
+          },
+          {
+            "vol": 0.7,
+            "noten": "-/2 | -/474 | A4/2 -/4 | E4+G4+Bb4+C#5/6 | F4+A4+D5/4 C#5+E5 D5+F5 | G#4+D5+F5/4 G#4+D5+F5/2 | A4+C5+E5/6 | F4+D5/4 E4+C5 D4+B4 | C4+F#4+A4/4 C4+A4/2 | C4+A4/2 E4+C5/2 D4+B4/2 | C4+A4/6 | E4+G4+Bb4+C#5/6 | F4+A4+D5/4 C#5+E5 D5+F5 | D5+F5/4 D5+F5/2 | D5+F5/6 | G4+Eb5/4 F4+D5 Eb4+C5 | D4+F4+Bb4/4 D4+F4+A4/2 | D4+F4+G#4/4 D4+F4+G#4/2 | C4+E4+A4/4 -/2 | E4+B4/2 -/4 |"
+          },
+          {
+            "vol": 0.7,
+            "pedal": 6,
+            "noten": "-/2 | -/582 | A3/t C4/t E4/t A4/t C5/t E5/t D5/t C5/t B4/t | A4/t C5/t E5/t A5/t C6/t E6/t D6/t C6/t B5/t | A5/t C6/t E6/t A6/t C7/t E7/t D7/t C7/t B6/t |"
           }
         ]
       }

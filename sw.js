@@ -1,6 +1,6 @@
-// Service Worker: App-Shell vorab cachen, songs.json "network first", Audio bei Bedarf cachen.
+// Service Worker: App-Shell vorab cachen, danach "network first", offline aus dem Cache.
 // Bei Aenderungen an Dateien hier CACHE hochzaehlen.
-const CACHE = 'sca-v4';
+const CACHE = 'sca-v6';
 const SHELL = ['./', 'index.html', 'style.css', 'js/app.js', 'js/synth.js', 'js/klavier.js', 'songs.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 
@@ -15,8 +15,9 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
   // Audio-Dateien (Range-Requests) nicht abfangen, der Browser streamt sie selbst
   if (req.headers.has('range')) return;
-  const isData = req.url.endsWith('songs.json');
-  e.respondWith(isData
-    ? fetch(req).then(r => { const c = r.clone(); caches.open(CACHE).then(x => x.put(req, c)); return r; }).catch(() => caches.match(req))
-    : caches.match(req).then(hit => hit || fetch(req).then(r => { if (r.ok) { const c = r.clone(); caches.open(CACHE).then(x => x.put(req, c)); } return r; })));
+  // Immer zuerst das Netz, damit Code und songs.json zusammenpassen; offline aus dem Cache
+  e.respondWith(fetch(req, { cache: 'no-cache' }).then(r => {
+    if (r.ok) { const c = r.clone(); e.waitUntil(caches.open(CACHE).then(x => x.put(req, c))); }
+    return r;
+  }).catch(() => caches.match(req, { ignoreSearch: true }).then(hit => hit || Response.error())));
 });
