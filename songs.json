@@ -1,0 +1,29 @@
+{
+  "_hinweis": "Platzhalter-Songs. Ohne 'src' erzeugt die App den Ton per Web Audio aus 'synth'. Echte Songs: 'src': 'audio/dateiname.mp3' eintragen (nur eigene/lizenzierte Dateien, siehe docs/URHEBERRECHT.md). 'cover' (optional): Bildpfad, sonst Farbverlauf + Emoji.",
+  "songs": [
+    { "id": "neon-skyline", "titel": "Neon Skyline", "kuenstler": "AI Studio", "genre": "Synthwave", "emoji": "🌆", "farben": ["#ff2a6d", "#05d9e8"],
+      "synth": { "bpm": 104, "root": 57, "skala": "moll", "wave": "sawtooth", "melodie": [0,-1,2,4,3,-1,2,0,4,-1,5,7,5,4,2,-1], "akkorde": [0,5,3,4], "drums": true } },
+    { "id": "regen-cafe", "titel": "Regen im Café", "kuenstler": "AI Studio", "genre": "Lo-Fi", "emoji": "☔", "farben": ["#4b6cb7", "#182848"],
+      "synth": { "bpm": 78, "root": 60, "skala": "dorisch", "wave": "triangle", "melodie": [4,-1,-1,2,0,-1,2,-1,3,-1,-1,1,-1,0,-1,-1], "akkorde": [0,3,1,4], "drums": true } },
+    { "id": "heldenmarsch", "titel": "Heldenmarsch", "kuenstler": "AI Studio", "genre": "Orchestral", "emoji": "🛡️", "farben": ["#f7971e", "#7b1e1e"],
+      "synth": { "bpm": 112, "root": 50, "skala": "moll", "wave": "square", "melodie": [0,0,-1,0,4,-1,3,-1,2,2,-1,2,5,-1,4,-1], "akkorde": [0,5,2,6], "drums": true } },
+    { "id": "sternenstaub", "titel": "Sternenstaub", "kuenstler": "AI Studio", "genre": "Ambient", "emoji": "✨", "farben": ["#654ea3", "#eaafc8"],
+      "synth": { "bpm": 66, "root": 64, "skala": "pentatonisch", "wave": "sine", "melodie": [0,-1,-1,-1,2,-1,-1,-1,4,-1,-1,-1,3,-1,-1,-1], "akkorde": [0,2,4,2], "drums": false } },
+    { "id": "turbo-nacht", "titel": "Turbo Nacht", "kuenstler": "AI Studio", "genre": "Electro", "emoji": "🏎️", "farben": ["#00c6ff", "#0072ff"],
+      "synth": { "bpm": 128, "root": 55, "skala": "moll", "wave": "sawtooth", "melodie": [0,0,7,0,0,7,0,5,0,0,7,0,3,0,5,-1], "akkorde": [0,0,5,4], "drums": true } },
+    { "id": "sonntagsspaziergang", "titel": "Sonntagsspaziergang", "kuenstler": "AI Studio", "genre": "Akustik", "emoji": "🌳", "farben": ["#56ab2f", "#a8e063"],
+      "synth": { "bpm": 96, "root": 62, "skala": "dur", "wave": "triangle", "melodie": [0,2,4,2,5,4,2,-1,4,5,7,5,4,2,0,-1], "akkorde": [0,4,5,3], "drums": false } },
+    { "id": "schattenjagd", "titel": "Schattenjagd", "kuenstler": "AI Studio", "genre": "Dark Trap", "emoji": "🦇", "farben": ["#232526", "#7f00ff"],
+      "synth": { "bpm": 140, "root": 48, "skala": "moll", "wave": "square", "melodie": [0,-1,-1,0,-1,3,-1,-1,0,-1,-1,5,4,-1,3,-1], "akkorde": [0,0,5,6], "drums": true } },
+    { "id": "pixel-abenteuer", "titel": "Pixel-Abenteuer", "kuenstler": "AI Studio", "genre": "Chiptune", "emoji": "👾", "farben": ["#f953c6", "#b91d73"],
+      "synth": { "bpm": 150, "root": 64, "skala": "dur", "wave": "square", "melodie": [0,4,7,4,0,4,7,9,7,5,4,2,4,2,0,-1], "akkorde": [0,3,4,0], "drums": true } },
+    { "id": "mitternachtsjazz", "titel": "Mitternachtsjazz", "kuenstler": "AI Studio", "genre": "Jazz", "emoji": "🎷", "farben": ["#141e30", "#f2994a"],
+      "synth": { "bpm": 88, "root": 58, "skala": "dorisch", "wave": "sine", "melodie": [2,-1,4,5,-1,4,2,-1,0,-1,2,3,-1,2,-1,-1], "akkorde": [1,4,0,0], "drums": true } }
+  ],
+  "playlists": [
+    { "id": "fokus", "titel": "Fokus & Ruhe", "beschreibung": "Zum Arbeiten und Lernen", "songs": ["regen-cafe", "sternenstaub", "sonntagsspaziergang", "mitternachtsjazz"], "farben": ["#4b6cb7", "#654ea3"], "emoji": "🎧" },
+    { "id": "nachtfahrt", "titel": "Nachtfahrt", "beschreibung": "Synths, Beats und Neonlicht", "songs": ["neon-skyline", "turbo-nacht", "schattenjagd"], "farben": ["#ff2a6d", "#232526"], "emoji": "🌃" },
+    { "id": "film", "titel": "Soundtrack-Kino", "beschreibung": "Grosse Gefühle, grosse Bilder", "songs": ["heldenmarsch", "sternenstaub", "schattenjagd"], "farben": ["#f7971e", "#7b1e1e"], "emoji": "🎬" },
+    { "id": "retro", "titel": "Retro-Games", "beschreibung": "8-Bit und Elektro", "songs": ["pixel-abenteuer", "turbo-nacht", "neon-skyline"], "farben": ["#f953c6", "#0072ff"], "emoji": "🕹️" }
+  ]
+}

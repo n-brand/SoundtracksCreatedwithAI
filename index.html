@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soundtracks Created with AI</title>
+<meta name="theme-color" content="#0b0b10">
+<meta name="description" content="Musik-Player für AI-generierte Songs und Soundtracks">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="logo"><span class="logo-dot">▶</span> AI Soundtracks</div>
+    <div class="searchbox"><input id="q" type="search" placeholder="Songs, Genres suchen" aria-label="Suche" autocomplete="off"></div>
+  </header>
+
+  <nav id="nav" aria-label="Hauptmenü">
+    <button data-view="home" class="active"><span>🏠</span><b>Start</b></button>
+    <button data-view="search"><span>🔍</span><b>Suche</b></button>
+    <button data-view="library"><span>📚</span><b>Mediathek</b></button>
+  </nav>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div id="playerbar" hidden>
+    <div class="pb-progress"><input id="pb-seek" type="range" min="0" max="1000" value="0" aria-label="Fortschritt"></div>
+    <div class="pb-row">
+      <button class="pb-info" id="pb-open" aria-label="Vollbild-Player öffnen">
+        <div class="cover sm" id="pb-cover"></div>
+        <div class="meta"><b id="pb-title">–</b><span id="pb-artist">–</span></div>
+      </button>
+      <div class="pb-ctrl">
+        <button id="pb-prev" aria-label="Zurück">⏮</button>
+        <button id="pb-play" class="big" aria-label="Play/Pause">▶</button>
+        <button id="pb-next" aria-label="Weiter">⏭</button>
+      </div>
+      <div class="pb-time"><span id="pb-cur">0:00</span> / <span id="pb-dur">0:00</span></div>
+      <div class="pb-extra">
+        <button id="pb-like" aria-label="Gefällt mir">♡</button>
+        <span class="vol"><button id="pb-mute" aria-label="Stumm">🔊</button><input id="pb-vol" type="range" min="0" max="100" value="80" aria-label="Lautstärke"></span>
+        <button id="pb-queue" aria-label="Warteschlange">☰</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="full" hidden aria-label="Player">
+    <div class="full-bg" id="full-bg"></div>
+    <div class="full-head"><button id="full-close" aria-label="Schliessen">⌄</button><span>Wird abgespielt</span><button id="full-queue" aria-label="Warteschlange">☰</button></div>
+    <div class="full-body">
+      <div class="cover xl" id="full-cover"></div>
+      <div class="full-meta"><div><h2 id="full-title">–</h2><p id="full-artist">–</p></div><button id="full-like" aria-label="Gefällt mir">♡</button></div>
+      <input id="full-seek" type="range" min="0" max="1000" value="0" aria-label="Fortschritt">
+      <div class="full-times"><span id="full-cur">0:00</span><span id="full-dur">0:00</span></div>
+      <div class="full-ctrl">
+        <button id="f-shuffle" aria-label="Zufall">🔀</button>
+        <button id="f-prev" aria-label="Zurück">⏮</button>
+        <button id="f-play" class="big" aria-label="Play/Pause">▶</button>
+        <button id="f-next" aria-label="Weiter">⏭</button>
+        <button id="f-repeat" aria-label="Wiederholen">🔁</button>
+      </div>
+    </div>
+  </section>
+
+  <aside id="queue" hidden aria-label="Warteschlange">
+    <div class="q-head"><h3>Warteschlange</h3><button id="q-close" aria-label="Schliessen">✕</button></div>
+    <div id="q-list"></div>
+  </aside>
+  <div id="toast" role="status"></div>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
