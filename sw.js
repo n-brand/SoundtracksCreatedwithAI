@@ -1,6 +1,6 @@
 // Service Worker: App-Shell vorab cachen, danach "network first", offline aus dem Cache.
 // Bei Aenderungen an Dateien hier CACHE hochzaehlen.
-const CACHE = 'sca-v6';
+const CACHE = 'sca-v7';
 const SHELL = ['./', 'index.html', 'style.css', 'js/app.js', 'js/synth.js', 'js/klavier.js', 'songs.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 

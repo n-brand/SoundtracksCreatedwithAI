@@ -46,6 +46,9 @@ h1,h2,h3,p{margin:0}
 .pill{background:var(--tx);color:#000;border-radius:24px;padding:9px 20px;font-weight:600}.pill:hover{background:#ddd}
 .pill.ghost{background:var(--bg3);color:var(--tx)}
 .leer{color:var(--tx2);padding:30px 0;text-align:center}
+.fuss{margin-top:36px;text-align:center;font-size:13px}
+.fuss a{display:inline-block;padding:8px 12px;color:#dcdce8;border-radius:8px;text-underline-offset:3px}
+.fuss a:hover{color:#fff}.fuss a:focus-visible{outline:2px solid #fff}
 /* Player-Leiste */
 #playerbar{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(90deg,color-mix(in srgb,var(--c1) 55%,#0d0a1c),color-mix(in srgb,var(--c2) 40%,#0d0a1c));backdrop-filter:blur(14px);z-index:10;padding-bottom:env(safe-area-inset-bottom);border-top:1px solid #ffffff12}
 #playerbar[hidden],#full[hidden],#queue[hidden]{display:none}

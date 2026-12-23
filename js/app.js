@@ -51,6 +51,8 @@ function songRow(s, ctx, i) {
 const plCard = p => `<button class="card" data-pl="${p.id}">${cover(p, '')}<b>${esc(p.titel)}</b><span>${esc(p.beschreibung || '')}</span></button>`;
 const songCard = s => `<button class="card" data-play="${s.id}" data-ctx="all">${cover(s, '')}<b>${esc(s.titel)}</b><span>${esc(s.genre)}</span></button>`;
 
+const FUSS = '<footer class="fuss"><a href="https://n-brand.github.io/portfolio/" target="_blank" rel="noopener">Erstellt von Nicolas Brand</a></footer>';
+
 function render() {
   const m = $('#main'); const v = S.view;
   document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('active', b.dataset.view === (v === 'playlist' ? 'library' : v)));
@@ -78,6 +80,7 @@ function render() {
       <div class="btns"><button class="pill" data-playlist="${p.id}">▶ Abspielen</button><button class="pill ghost" data-playlist="${p.id}" data-shuffle="1">🔀 Zufall</button></div></div></div>
       ${list.map(s => songRow(s, 'pl:' + p.id)).join('')}`;
   }
+  m.insertAdjacentHTML('beforeend', FUSS);
 }
 function go(view, arg) { S.view = view; S.viewArg = arg || null; render(); $('#main').scrollTop = 0; }
 
