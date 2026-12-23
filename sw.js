@@ -1,6 +1,6 @@
 // Service Worker: App-Shell vorab cachen, songs.json "network first", Audio bei Bedarf cachen.
 // Bei Aenderungen an Dateien hier CACHE hochzaehlen.
-const CACHE = 'sca-v1';
+const CACHE = 'sca-v3';
 const SHELL = ['./', 'index.html', 'style.css', 'js/app.js', 'js/synth.js', 'songs.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 

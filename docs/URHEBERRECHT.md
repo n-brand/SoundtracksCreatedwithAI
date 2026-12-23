@@ -63,3 +63,7 @@ Begruendung: Ein Nachbau ist urheberrechtlich eine Vervielfaeltigung/Bearbeitung
 - Attribution und Lizenzen pro Track in der PWA dokumentieren.
 
 *Keine Rechtsberatung. Texte fuer Dritte/Behoerden vor Nutzung pruefen lassen.*
+
+## Eigener Hard-Rock-Song "Schwarze Strasse"
+
+Eigene, selbst erfundene Platzhalter-Komposition (Web-Audio-Synth, `songs.json`, id `schwarze-strasse`): Rock-Stil (verzerrte Power-Chords, Rock-Beat, Moll-Pentatonik) ohne Riff, Melodie, Text oder Namen von "Back in Black" uebernommen. Stil allein ist nicht geschuetzt. Bei Ersatz durch einen AI-Song (z. B. Suno) nie Artist- oder Songnamen im Prompt nennen und das Ergebnis nicht mit dem Original vergleichbar machen.

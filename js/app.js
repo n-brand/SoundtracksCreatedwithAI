@@ -126,6 +126,7 @@ function uiSong() {
   $('#pb-artist').textContent = $('#full-artist').textContent = s.kuenstler + ' · ' + s.genre;
   for (const id of ['#pb-cover', '#full-cover']) { const c = $(id); c.style.cssText = coverStyle(s); c.textContent = coverInner(s); }
   $('#full-bg').style.background = s.cover ? `url('${s.cover}') center/cover` : grad(s.farben);
+  const R=document.documentElement.style; R.setProperty('--c1',s.farben[0]); R.setProperty('--c2',s.farben[1]);
   uiLike(); uiPlay(); document.title = s.titel + ' · AI Soundtracks';
   if (S.view !== 'search') { const sc = $('#main').scrollTop; render(); $('#main').scrollTop = sc; } else document.querySelectorAll('.row').forEach(r => r.classList.toggle('now', r.dataset.play === s.id));
   renderQueue();
