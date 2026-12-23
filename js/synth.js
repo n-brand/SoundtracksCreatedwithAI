@@ -1,6 +1,8 @@
 // Platzhalter-Ton: rendert aus der "synth"-Beschreibung einer Song-Eintrags
 // per OfflineAudioContext eine WAV-Datei (Blob-URL). So laeuft alles ueber ein
 // normales <audio>-Element (Seek, Lautstaerke, Media Session funktionieren gleich).
+import { renderKlavier } from './klavier.js';
+
 const SKALEN = {
   dur: [0, 2, 4, 5, 7, 9, 11],
   moll: [0, 2, 3, 5, 7, 8, 10],
@@ -17,8 +19,8 @@ function grad(skala, d) { // Skalenstufe -> Halbtoene (auch ueber Oktaven)
   return s[((d % s.length) + s.length) % s.length] + 12 * Math.floor(d / s.length);
 }
 
-function wavBlob(buf) {
-  const d = buf.getChannelData(0), n = d.length, v = new DataView(new ArrayBuffer(44 + n * 2));
+function wavBlob(d) { // d: Float32Array, mono
+  const n = d.length, v = new DataView(new ArrayBuffer(44 + n * 2));
   const w = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
   w(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true);
   v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, SR, true); v.setUint32(28, SR * 2, true);
@@ -28,6 +30,10 @@ function wavBlob(buf) {
 }
 
 export async function renderSynth(s) {
+  if (s.stimmen) { // Klavierstueck mit Notenlisten
+    const d = renderKlavier(s, SR);
+    return { url: URL.createObjectURL(wavBlob(d)), dauer: d.length / SR };
+  }
   const beat = 60 / s.bpm, takt = beat * 4;
   const takte = Math.max(4, Math.round(ZIEL_SEKUNDEN / takt / 4) * 4); // Vielfaches von 4
   const dauer = takte * takt;
@@ -71,7 +77,7 @@ export async function renderSynth(s) {
           const th = tb + off * beat; g.gain.setValueAtTime(0.06, th); g.gain.exponentialRampToValueAtTime(0.001, th + 0.05); n.connect(f); f.connect(g); g.connect(master); n.start(th); n.stop(th + 0.06); } }
     }
     const buf = await ctx.startRendering();
-    return { url: URL.createObjectURL(wavBlob(buf)), dauer };
+    return { url: URL.createObjectURL(wavBlob(buf.getChannelData(0))), dauer };
   }
 
   for (let b = 0; b < takte; b++) {
@@ -102,5 +108,5 @@ export async function renderSynth(s) {
     }
   }
   const buf = await ctx.startRendering();
-  return { url: URL.createObjectURL(wavBlob(buf)), dauer };
+  return { url: URL.createObjectURL(wavBlob(buf.getChannelData(0))), dauer };
 }

@@ -5,6 +5,7 @@ Kleine installierbare PWA im Stil von YouTube Music für AI-generierte Songs. Re
 ## Aufbau
 - `index.html`, `style.css`, `js/app.js` (UI, Queue, Likes, Media Session), `js/synth.js` (Platzhalter-Ton per Web Audio -> WAV-Blob)
 - `songs.json`: alle Songs und Playlists. Ohne `src` wird der Ton aus `synth` erzeugt; echte Songs: `"src": "audio/xyz.mp3"` (und optional `"cover"`).
+- `js/klavier.js`: Klavierklang und Notenlisten für mehrstimmige Stücke (Eintrag mit `synth.stimmen` in `songs.json`; Notenformat steht oben in der Datei, `|` prüft die Taktlänge)
 - `manifest.webmanifest`, `sw.js` (Offline-Cache; bei Dateiänderungen `CACHE` in sw.js hochzählen), `icons/` (erzeugt mit `node tools/make-icons.js`)
 - `tools/serve.js`: lokaler Server `node tools/serve.js 8123` (Service Worker braucht localhost/https)
 - `docs/URHEBERRECHT.md`: Einschätzung zu fremder Musik (kein Rechtsrat)
